@@ -441,6 +441,13 @@
       ],
       "Retrieval from Episodic memory": [
         {
+          "paper": "EviLoom: Query-Time Evidence Weaving from Multimodal Memory",
+          "link": "https://arxiv.org/abs/2612.26268",
+          "venue": "arXiv",
+          "date": "2026-12",
+          "label": "xu2026eviloom"
+        },
+        {
           "label": "paranjape2023art"
         },
         {

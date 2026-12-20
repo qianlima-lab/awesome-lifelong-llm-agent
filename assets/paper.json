@@ -206,6 +206,13 @@
     ],
     "Parametric Memory": [
       {
+        "paper": "20,000 facts learned one after another inside a 7B model's weights: answers, LLM-judge verdicts and scripts (ZsRE, Qwen2.5-7B-Instruct)",
+        "link": "https://doi.org/10.5281/zenodo.25370389",
+        "venue": "Zenodo",
+        "date": "2026-12",
+        "label": "eagleai2026zsre20k"
+      },
+      {
         "paper": "WISE: Rethinking the Knowledge Memory for Lifelong Model Editing of Large Language Models",
         "link": "https://arxiv.org/pdf/2405.14768",
         "venue": "NeurIPS",

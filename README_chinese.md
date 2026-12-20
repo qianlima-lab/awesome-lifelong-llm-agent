@@ -85,6 +85,7 @@
 
 | 标题 | 会议/期刊 | 日期 |
 |:---|:---|:---|
+|[20,000 facts learned one after another inside a 7B model's weights: answers, LLM-judge verdicts and scripts (ZsRE, Qwen2.5-7B-Instruct)](https://doi.org/10.5281/zenodo.25370389)|Zenodo|2026-12|
 |[ELDER: Enhancing Lifelong Model Editing with Mixture-of-LoRA](https://arxiv.org/pdf/2408.11869)|arXiv|2024-08|
 |[WISE: Rethinking the Knowledge Memory for Lifelong Model Editing of Large Language Models](https://arxiv.org/pdf/2405.14768)|NeurIPS|2024-05|
 |[WilKE: Wise-Layer Knowledge Editor for Lifelong Knowledge Editing](https://arxiv.org/pdf/2402.10987)|ACL|2024-02|

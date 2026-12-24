@@ -536,6 +536,20 @@
           "label": "razzhigaev2026ouroboros"
         },
         {
+          "paper": "AutoSR: Automatic Symbolic Regression by Searching Research States",
+          "link": "https://arxiv.org/abs/2608.16876",
+          "venue": "arXiv",
+          "date": "2026-08",
+          "label": "zhang2026autosr"
+        },
+        {
+          "paper": "AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search",
+          "link": "https://arxiv.org/abs/2608.11250",
+          "venue": "arXiv",
+          "date": "2026-08",
+          "label": "ye2026agonalpha"
+        },
+        {
           "paper": "Agon: An Autonomous Large-Scale Omnidisciplinary Research System Built on Prompt Economy",
           "link": "https://arxiv.org/abs/2606.24177",
           "venue": "arXiv",

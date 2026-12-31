@@ -529,11 +529,11 @@
           "label": "wang2026who"
         },
         {
-          "paper": "Ouroboros: A Self-Developing Frontier Coding Agent with Reviewed Core Evolution",
-          "link": "https://arxiv.org/pdf/2608.08311",
+          "paper": "AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search",
+          "link": "https://arxiv.org/abs/2608.11250",
           "venue": "arXiv",
           "date": "2026-08",
-          "label": "razzhigaev2026ouroboros"
+          "label": "ye2026agonalpha"
         },
         {
           "paper": "AutoSR: Automatic Symbolic Regression by Searching Research States",
@@ -543,11 +543,11 @@
           "label": "zhang2026autosr"
         },
         {
-          "paper": "AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search",
-          "link": "https://arxiv.org/abs/2608.11250",
+          "paper": "Ouroboros: A Self-Developing Frontier Coding Agent with Reviewed Core Evolution",
+          "link": "https://arxiv.org/pdf/2608.08311",
           "venue": "arXiv",
           "date": "2026-08",
-          "label": "ye2026agonalpha"
+          "label": "razzhigaev2026ouroboros"
         },
         {
           "paper": "Agon: An Autonomous Large-Scale Omnidisciplinary Research System Built on Prompt Economy",
